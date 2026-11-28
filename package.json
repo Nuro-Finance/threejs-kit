@@ -1,0 +1,48 @@
+{
+  "name": "threejs-kit",
+  "version": "0.1.0",
+  "description": "A playable character in a good-looking 3D world in five minutes, with an agent skill so Claude, Codex or Cursor can build the rest of the game with you. three.js and Rapier, plain JavaScript.",
+  "keywords": [
+    "threejs",
+    "three.js",
+    "rapier",
+    "game",
+    "3d",
+    "character-controller",
+    "third-person",
+    "webgl",
+    "starter",
+    "template",
+    "claude",
+    "ai-agents",
+    "vite"
+  ],
+  "homepage": "https://nuro-finance.github.io/threejs-kit/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nuro-Finance/threejs-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nuro-Finance/threejs-kit/issues"
+  },
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "perf": "node scripts/perf-check.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@10.34.9"
+}

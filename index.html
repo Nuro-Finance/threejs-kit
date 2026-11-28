@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>three.js kit</title>
+  <style>
+    :root { --text: #f4f1ea; --dim: rgba(244, 241, 234, 0.66); --edge: rgba(255, 255, 255, 0.12); --blue: #a4c8ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; color: var(--text); font: 400 16px/1.5 ui-sans-serif, -apple-system, system-ui, sans-serif;
+      background: radial-gradient(120% 80% at 50% 110%, #c98a55 0%, #4a3a3c 32%, #142238 62%, #070a12 100%); }
+    main { max-width: 920px; margin: 0 auto; padding: 72px 16px 48px; }
+    .kicker { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue); }
+    h1 { font-size: clamp(36px, 6vw, 60px); line-height: 1.05; margin: 10px 0 14px; font-weight: 700; letter-spacing: -0.02em; }
+    .lede { color: var(--dim); font-size: 18px; max-width: 34rem; margin: 0 0 40px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .card { display: flex; flex-direction: column; min-height: 196px; padding: 22px; border-radius: 18px; color: inherit; text-decoration: none;
+      background: rgba(14, 16, 22, 0.42); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      box-shadow: inset 0 0 0 1px var(--edge); transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.25s; }
+    a.card:hover { transform: translateY(-3px); background: rgba(24, 28, 38, 0.5); }
+    .card h2 { margin: 6px 0 6px; font-size: 20px; }
+    .card p { margin: 0; color: var(--dim); font-size: 14px; }
+    .num { font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--blue); }
+    .foot { margin-top: auto; padding-top: 18px; font-size: 13px; color: var(--text); }
+    .foot span { display: inline-block; transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1); }
+    a.card:hover .foot span { transform: translateX(3px); }
+    .soon { align-self: flex-start; font-size: 12px; padding: 4px 10px; border-radius: 999px; color: var(--dim); box-shadow: inset 0 0 0 1px var(--edge); }
+    .looks { margin-top: 14px; display: flex; gap: 8px; flex-wrap: wrap; }
+    .looks a { font-size: 12px; padding: 6px 10px; border-radius: 999px; color: var(--text); text-decoration: none; box-shadow: inset 0 0 0 1px var(--edge); }
+    .looks a:hover { background: rgba(255, 255, 255, 0.08); }
+    .locked { opacity: 0.85; }
+    .locked .num { color: var(--dim); }
+    footer { margin-top: 48px; color: var(--dim); font-size: 13px; }
+    footer a { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="kicker">three.js kit</div>
+    <h1>A character in a world.<br />In five minutes.</h1>
+    <p class="lede">Rapier physics, a chase camera that behaves, a lit desert that looks good on day one, and an agent skill so Claude or GPT can build the rest of the game with you.</p>
+    <div class="grid">
+      <a class="card" href="examples/01-walk/">
+        <div class="num">01</div>
+        <h2>Walk</h2>
+        <p>Run, jump, climb stairs and ramps. Dust under the feet.</p>
+        <div class="foot">Play <span>&rarr;</span></div>
+      </a>
+      <a class="card" href="examples/02-quest/">
+        <div class="num">02</div>
+        <h2>Quest</h2>
+        <p>A three-step objective with a guide arrow, beam and ring.</p>
+        <div class="foot">Play <span>&rarr;</span></div>
+      </a>
+      <div class="card locked">
+        <div class="num">03</div>
+        <h2>The Playbook</h2>
+        <p>Vehicles, a full mission system, your own characters, open-world streaming and phone performance.</p>
+        <div class="foot soon">Coming soon</div>
+      </div>
+    </div>
+    <div class="looks" style="margin-top: 20px">
+      <a href="examples/01-walk/?look=day">Walk by day</a>
+      <a href="examples/01-walk/?look=dusk">Walk at dusk</a>
+      <a href="examples/01-walk/?look=night">Walk at night</a>
+    </div>
+    <footer><a href="https://github.com/Nuro-Finance/threejs-kit">Get the code on GitHub</a>. MIT licence. Press P in any example for the perf readout. Built with Neo.</footer>
+  </main>
+</body>
+</html>
