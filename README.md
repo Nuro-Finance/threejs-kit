@@ -134,7 +134,9 @@ More free playbooks for building with AI agents: [neo-playbooks](https://github.
 
 ## Contributing
 
-Issues and pull requests are welcome, especially new examples. Keep `pnpm test` and `pnpm perf` green, and look at your change by day, dusk and night.
+This repo is the home of the three.js kit. Open issues and pull requests here; Neo pulls the kit from this repo, so nothing you merge gets overwritten.
+
+New examples are especially welcome. Keep `pnpm test` and `pnpm perf` green, and look at your change by day, dusk and night.
 
 ## Credits and licence
 
